@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#123b32">
+  <meta name="description" content="معرّف المتصل اليمني Pro">
+  <title>معرّف المتصل اليمني Pro</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="hero">
+      <div class="mark" aria-hidden="true">Y</div>
+      <p class="eyebrow">YEMEN CALLER ID</p>
+      <h1>معرّف المتصل اليمني <span>Pro</span></h1>
+      <p class="sub">ابحث عن رقم أو استخدم جهات اتصالك بعد منح الإذن.</p>
+    </header>
+
+    <section class="panel" aria-labelledby="number-title">
+      <h2 id="number-title">البحث عن رقم</h2>
+      <label for="number">رقم الهاتف</label>
+      <div class="search-row">
+        <input id="number" type="tel" inputmode="tel" autocomplete="tel" placeholder="مثال: 7XXXXXXXX">
+        <button id="numberSearch" type="button">بحث</button>
+      </div>
+      <p id="numberResult" class="result" aria-live="polite">أدخل الرقم للبحث.</p>
+    </section>
+
+    <section class="panel" aria-labelledby="contacts-title">
+      <h2 id="contacts-title">البحث بالاسم من جهات الاتصال</h2>
+      <p class="notice">لن يتم فتح جهات اتصالك أو البحث فيها إلا بعد موافقتك. يمكنك استخدام البحث بالرقم دون تفعيل هذه الميزة.</p>
+      <button id="enableContacts" class="secondary" type="button">الموافقة وتفعيل البحث بالاسم</button>
+      <div id="contactArea" hidden>
+        <label for="contactName">اسم جهة الاتصال</label>
+        <input id="contactName" type="search" placeholder="اكتب الاسم بعد اختيار جهات الاتصال">
+        <button id="pickContacts" type="button">اختيار جهات الاتصال</button>
+        <ul id="contactResults" class="contacts"></ul>
+      </div>
+      <p id="contactStatus" class="result" aria-live="polite">ميزة البحث بالاسم غير مفعّلة.</p>
+    </section>
+    <footer>الإصدار 2.0 · خصوصيتك أولاً</footer>
+  </main>
+  <script src="./app.js"></script>
+</body>
+</html>

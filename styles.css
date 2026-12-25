@@ -1,0 +1,53 @@
+:root {
+  font-family: system-ui, -apple-system, "Segoe UI", Tahoma, sans-serif;
+  color: #17332d;
+  background: #f3f6f3;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; padding: 24px 14px;
+  background: linear-gradient(145deg, #eaf1ec, #f8f7f1);
+}
+.app { width: min(100%, 620px); margin: auto; }
+.hero { text-align: center; padding: 26px 16px 22px; }
+.mark {
+  display: grid; place-items: center; width: 58px; height: 58px;
+  margin: auto; border-radius: 18px; background: #123b32;
+  color: #e7c56c; font-size: 30px; font-weight: 800;
+}
+.eyebrow { margin: 12px 0 4px; color: #987b35; font-size: 11px; letter-spacing: 2px; font-weight: 800; }
+h1 { font-size: clamp(23px, 5vw, 32px); margin: 6px 0; color: #123b32; }
+h1 span { color: #a9842d; }
+.sub { color: #61716a; }
+.panel {
+  background: #fff; border: 1px solid #e1e9e2; border-radius: 20px;
+  padding: 22px; margin: 14px 0; box-shadow: 0 8px 28px #17332d0a;
+}
+h2 { font-size: 18px; margin: 0 0 16px; color: #123b32; }
+label { display: block; font-size: 13px; font-weight: 700; margin: 12px 0 7px; }
+.search-row { display: flex; gap: 8px; }
+input {
+  width: 100%; min-width: 0; border: 1px solid #d6e0d8;
+  border-radius: 12px; padding: 13px; font: inherit; outline: none;
+}
+input:focus { border-color: #987b35; box-shadow: 0 0 0 3px #d9bd7040; }
+button {
+  border: 0; border-radius: 12px; padding: 12px 18px;
+  background: #123b32; color: #fff; font: inherit; font-weight: 700; cursor: pointer;
+}
+button:focus-visible { outline: 3px solid #d4b65e; outline-offset: 2px; }
+button:disabled { opacity: .65; cursor: default; }
+.secondary { width: 100%; background: #f2e9ce; color: #57451c; }
+.notice {
+  background: #f7f3e8; border-right: 3px solid #b18b36;
+  padding: 12px; border-radius: 9px; color: #66572f; font-size: 13px; line-height: 1.8;
+}
+.result { font-size: 13px; color: #63736a; min-height: 22px; }
+.contacts { padding-right: 20px; line-height: 2; overflow-wrap: anywhere; }
+#contactArea > button { margin-top: 10px; }
+footer { text-align: center; color: #87948d; font-size: 12px; padding: 18px; }
+[hidden] { display: none !important; }
+@media (max-width: 420px) {
+  .search-row { flex-direction: column; }
+  .search-row button { width: 100%; }
+}
